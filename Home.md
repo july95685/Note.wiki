@@ -13,4 +13,5 @@ react中，冒泡的时候，冒泡到body层，再执行事件
 它是阻止原生的事件冒泡，说白了就是在body => document时杀掉
 但我们使用时往往被其他监听影响
 e.nativeEvent.stopImmediatePropagation
-stopImmediatePropagation可以让事件立即停止，但这些都是对原生的事件来说的
+stopImmediatePropagation可以让事件立即停止，如果有事件绑定到了document上，辣么就需要用到他来阻止body => document上的冒泡
+但这些都是对原生的事件来说的
